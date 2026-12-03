@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		8P8i44EaWzavEMvO0g9RtiyxP/A=
+		zGqjcJjIXUtKuG+QkbLWbJSoijs=
 		</data>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		OWI7JrWwlBmpIHz+6l1ZYcDG1as=
+		9speErh4OLVzDd5zbZiqZ5hY7zA=
 		</data>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		8P8i44EaWzavEMvO0g9RtiyxP/A=
+		zGqjcJjIXUtKuG+QkbLWbJSoijs=
 		</data>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Gd3JKmODGIAS8cd5DqYwWO4yicE=
+		bYkLIH4qk+foPXdq5Uag9uLUve0=
 		</data>
 		<key>ProfileIcon.png</key>
 		<data>
@@ -522,7 +522,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PXqizK8MR94fhwETEVqEKEQRADaH5M4KHnVcV6jeCWk=
+			KFe4xto1MLnpI5sAO2H8kF/AfA08H2r/aTKoaWv08SA=
 			</data>
 		</dict>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -550,14 +550,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UxKQQV08inHFycu7ZXpu3OL8S2Bt7nZ5JF0Oun1BZ4s=
+			gFSQf3un+JA57RJtYBHhet4M3edCmAufPn5nKDqzvJA=
 			</data>
 		</dict>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PXqizK8MR94fhwETEVqEKEQRADaH5M4KHnVcV6jeCWk=
+			KFe4xto1MLnpI5sAO2H8kF/AfA08H2r/aTKoaWv08SA=
 			</data>
 		</dict>
 		<key>Modules/BoldDeskChatSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -585,7 +585,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			59KCCnbDQMLcSbLOAqBRLxMmPq8pj6mSi7HBuP44FVI=
+			LlUL7PdSXbynBTH/tgtIBMiwF4bUPD50Xu6PFuuTXqE=
 			</data>
 		</dict>
 		<key>ProfileIcon.png</key>
